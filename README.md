@@ -6,7 +6,7 @@
 
 A daily planner for the things you spend, eat, lift and learn.
 
-[Five themes](#five-themes) · [Daily workflows](#daily-workflows) · [Engineering](#engineering)
+**[Explore the interactive sample tour](https://trackitout.vercel.app/)** · [Five themes](#five-themes) · [Daily workflows](#daily-workflows) · [Engineering](#engineering)
 
 </div>
 
